@@ -2,11 +2,11 @@
 
 ## For everyone else who may wish to be closer:
 
-I'm 20 and medicated. I take nothing seriously. I literally don't gaf about anything concerning this game. Just talk to me about your issue
+I'm 20 and medicated. I take nothing seriously. I literally don't gaf about anything concerning this game LOL
 
 MINORS DNI. THIS MEANS PEOPLE 17 AND UNDER DONNNNNTTT TALK TO ME. Don't be vague either, just "adult" is sus asf.
 
-Don't be a piece of shit. Seriously just follow the basic DNI Idrk what else I could put on this line besides for that.
+Don't be a piece of shit or a weirdo. I'll tell you if you're being either or LOL. (follow the basic dni)
 
 Stay far, far away if you're a freak that likes to look at kids dating adults or family dating family. Anything like that basically
 
@@ -14,7 +14,7 @@ Stay far, far away if you're a freak that likes to look at kids dating adults or
 
 I might be boring until you seem easy enough to riff with, it's never you, I just have a hard time bouncing off of most people (ᵕ´  ∇  ˋ˶)
 
-I have a hard time with conversations in general so please be patient. I'm really timid while I'm testing the waters.. Small talk loves me
+I have a hard time with conversations in general so please be patient. I'm really timid while I'm testing the waters..
  
 ## I really like meeting new people! (+ so desperately need to) !! I hope we can roll around in dirt together!!! Plsplspls don't hesitate on trying to be closer! I will always try to go with the flow!! 𑣲 ༊𑇓ೃ˖༘ ᰔᩚ 
 
