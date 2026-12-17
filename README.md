@@ -10,7 +10,7 @@ Don't be a piece of shit. Seriously just follow the basic DNI Idrk what else I c
 
 Stay far, far away if you're a freak that likes to look at kids dating adults or family dating family. Anything like that basically
 
- I don't fully block people **until I feel I have to.** I will typically keep my distance or hide you for a few hours/days (literally my block list is 0. 
+ I don't fully block people **until I feel I have to.**  (literally my block list is 0) I will just hide you for a day ***USUALLY***
 
 I might be boring until you seem easy enough to riff with, it's never you, I just have a hard time bouncing off of most people (ᵕ´  ∇  ˋ˶)
 
