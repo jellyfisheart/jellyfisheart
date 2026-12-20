@@ -2,7 +2,7 @@
 
 ## For everyone else who may wish to be closer:
 
-I'm 20 and medicated. I take nothing seriously. I literally don't gaf about anything concerning this game LOL I'm here to make friends and laugh
+I'm 20 and medicated. I take nothing seriously. I literally don't gaf about anything concerning this game LOL I'm here to make friends.
 
 MINORS DNI. THIS MEANS PEOPLE 17 AND UNDER DONNNNNTTT TALK TO ME. Don't be vague either, just "adult" is sus asf.
 
