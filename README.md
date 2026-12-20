@@ -8,6 +8,8 @@ MINORS DNI. THIS MEANS PEOPLE 17 AND UNDER DONNNNNTTT TALK TO ME. Don't be vague
 
 Don't be a piece of shit or a weirdo. I'll tell you if you're being either or LOL. (follow the basic dni)
 
+If you're the type to be negative **all the time** and **only** talk shit/gossip stay away from me or I'll genuinely kill you 💞
+
 Stay far, far away if you're a freak that likes to look at kids dating adults or family dating family. Anything like that basically
 
  I don't fully block people **until I feel I have to.**  (literally my block list is 0) I will just hide you for a day ***USUALLY***
