@@ -10,7 +10,7 @@ Don't be a piece of shit or a weirdo. I'll tell you if you're being either or LO
 
 Stay far, far away if you're a freak that likes to look at kids dating adults or family dating family. Anything like that basically
 
-If you're the type to be negative **all the time** and **only** talk shit/gossip stay away from me or I'll genuinely kill you 💞 ((((IF you constantly complain about others too. This is why no one likes you!! ^w^))))
+If you're the type to be negative **all the time** in some type of way then genuinely fuck off!! Don't come near me till you cut the attitude!! ^w^
 
  I don't fully block people **until I feel I have to.**  (literally my block list is 0) I will just hide you for a day ***USUALLY***
 
